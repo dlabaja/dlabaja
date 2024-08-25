@@ -1,10 +1,8 @@
 **Yup, that's me. You're probably wondering how I got into this situation…**
 
-💻 C#, WebDev, also tried Python, Java and Rust
+💻 Mainly C# & WebDev
 
-⚙️ Web, ASP.NET, WPF, Gtk, Linux, Unity and more
-
-💾 MongoDB, Firebird, SQLite and their caching
+⚙️ ASP.NET, WPF, React, Next.js, ...
 
 🕒 Programming since 2020
 
