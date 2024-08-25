@@ -2,7 +2,7 @@
 
 💻 Mainly C# & WebDev
 
-⚙️ ASP.NET, WPF, React, Next.js, ...
+⚙️ React, Next.js, ASP.NET, WPF, ...
 
 🕒 Programming since 2020
 
