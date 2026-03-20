@@ -1,12 +1,10 @@
-**Yup, that's me. You're probably wondering how I got into this situation…**
+**Ok, možná programuju trochu víc...**
 
-💻 Mainly C# & WebDev
+💻 Hlavně WebDev a C#
 
-⚙️ React, Next.js, ASP.NET, WPF, ...
+🕒 Programuju od roku 2020
 
-🕒 Programming since 2020
-
-💖 Linux > Windows, Firefox > MS Edge
+💖 Linux > Windows, Librewolf > Firefox > MS Edge
 
 <a href="https://www.credly.com/badges/88114ba9-4e20-46c3-b264-915ffdfd0b1a/public_url">
  <img src="https://images.credly.com/size/110x110/images/f4ccdba9-dd65-4349-baad-8f05df116443/CCNASRWE__1_.png" height=100 />
