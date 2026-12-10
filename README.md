@@ -1,6 +1,6 @@
 **Ok, možná programuju trochu víc...**
 
-💻 Hlavně WebDev a C#
+💻 Hlavně WebDev, C#, Céčko my beloved
 
 🕒 Programuju od roku 2020
 
